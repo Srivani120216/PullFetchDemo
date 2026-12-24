@@ -1,2 +1,3 @@
 Welcome to Git Practical
 This line is added directly on GitHub.
+Git pull downloads and integrates changes.
